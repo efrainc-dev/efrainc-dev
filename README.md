@@ -1,24 +1,24 @@
 # Efrain Cuello
 
 ```yaml
-role: "Software Engineer | Backend, Integrations & Cloud Infrastructure"
-experience: "8+ years in Backend Systems, Integrations, Linux & Cloud Infrastructure"
+role: "Software Engineer | Cloud Infrastructure & DevOps"
+experience: "8+ years in Cloud Infrastructure, DevOps, Linux & Resilient Systems"
 
 stack:
-  backend_and_systems:
-    - "TypeScript · JavaScript · Node.js (Fastify, Express) · Next.js"
-    - "Medusa.js · Prisma · REST APIs · WebSockets"
-  data_and_messaging:
-    - "PostgreSQL · Redis · BullMQ · RabbitMQ"
   cloud_and_infra:
     - "Linux (Ubuntu, Debian, CentOS) · Docker · Nginx · Ansible"
     - "Google Cloud (GCE, Cloud Run, Vertex AI) · AWS (EC2, S3)"
     - "GitLab CI/CD · GitHub Actions · Cloudflare (Zero Trust, WAF, R2)"
+  backend_and_systems:
+    - "TypeScript · JavaScript · Node.js (Fastify, Express) · Python"
+    - "Prisma · REST APIs · WebSockets · Integration Testing (Testcontainers)"
+  data_and_messaging:
+    - "PostgreSQL · Redis · BullMQ · RabbitMQ"
 
 focus:
-  - "High-throughput backends & ERP/payment sync (200k+ SKUs)"
+  - "Production Linux servers, Docker & automated CI/CD pipelines (99.9% uptime)"
+  - "Google Cloud infrastructure (GCE, Cloud Run, IAM) & network hardening"
   - "Rate-limited caching proxies & real-time tracking over legacy APIs"
-  - "Production Linux servers, Docker & automated CI/CD pipelines"
   - "Network security, automated TLS, Nginx & Cloudflare Zero Trust"
 ```
 
