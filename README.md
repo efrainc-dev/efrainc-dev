@@ -13,7 +13,6 @@ stack:
     - "Linux (Ubuntu, Debian, CentOS) · Docker · Nginx · Ansible (On-Premise & Cloud)"
     - "GitLab CI/CD · GitHub Actions · Vitest · Testcontainers · Bash Scripting"
   cloud_and_security:
-    - "Google Cloud (GCE, Cloud Run, Vertex AI, IAM) · AWS (EC2, S3) · Azure"
     - "Cloudflare (Zero Trust, WAF, R2) · SSL/TLS Automation · Network Hardening"
 
 focus:
