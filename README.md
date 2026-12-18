@@ -19,7 +19,7 @@ focus:
   - "High-availability backend services, rate-limited caching proxies & real-time APIs"
   - "Fault-tolerant background workers & idempotent ERP integrations (200,000+ records)"
   - "Production Linux servers (on-premise & cloud), Docker & CI/CD pipelines (99.9% uptime)"
-  - "Infrastructure automation (Ansible, Python, Bash), Google Cloud, AWS & Cloudflare Zero Trust"
+  - "Infrastructure automation (OpenTofu,Ansible, Python, Bash),Cloudflare Zero Trust"
 ```
 
 > Reach me on [LinkedIn](https://www.linkedin.com/in/efraincuello/)
